@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        .resume{
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+            align-items: stretch;
+            height: 100%;
+            
+        }
+        .left{
+            background-color: lightgray;
+            border-radius: 20px;
+            display: flex;
+            flex-direction:row;
+           
+            justify-content: start;
+            width: 25%;
+            margin-left: 30px;  
+            
+            
+        }
+        .left , .right{
+            background-color: lightgray;
+            border-radius: 20px;
+            padding: 20px;
+            box-sizing: border-box;
+            flex-direction: column;
+            
+            
+            font-family: 'Montserrat', sans-serif;
+        }
+        .image{
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            
+            
+            
+        }
+        .image img{
+            width: 200px;
+            object-fit: cover;
+            height: 200px;
+            border-radius: 50%;
+            border: 1px solid lightgray;
+            
+        }
+        .img-text{
+            text-align: center;
+            margin-top: 10px;
+            
+        }
+        .img-text h1{
+            text-transform: uppercase;
+            font-size: 20px;
+            margin:0;
+            color: #00aaff;
+
+        }
+        .img-text h3{
+            margin:5px 0 0;
+            font-weight: 200;
+            font-size: 15px;
+            text-transform: uppercase;
+        }
+        .about{
+           
+            text-align: center;
+            margin: 0px;
+            align-items: start;
+            
+        }
+        .about h2{
+            color: #00aaff;
+            
+        }
+        .skills h3{
+            
+            text-align: center;
+            text-transform: uppercase;
+            color: #00aaff;
+        }
+        .skills ul{
+            list-style: none;
+            margin-left: 0px;
+            padding: 10px;
+            text-transform: uppercase;
+            font-size: 13px;
+        }
+        .contact{
+            margin-left: 10px;
+            padding: 10px;
+            
+        }
+        .contact h3{
+            text-align: center;
+            color: #00aaff;
+            text-transform: uppercase;
+        }
+        .reference{
+            margin-left: 15px;
+        }
+        .reference h3{
+            text-align: center;
+            color: #00aaff;
+            text-transform: uppercase;
+
+        }
+       
+        .skills-container {
+            display: flex;
+            gap: 20px;
+    }
+    .skills-column {
+      padding: 20px;
+    }
+    .skills-column h3 {
+      color: #00aaff;
+      font-size: 16px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+    .skills-column ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .skills-column ul li {
+      margin-bottom: 8px;
+      color: #555;
+    }
+    .right{
+        display: flex;
+        background-color: lightgray;
+        flex-direction: column;
+        justify-content: space-between;
+        
+        width: 50%;
+        border-radius: 20px;
+        
+        
+    }
+    .section-title{
+      margin: 0;
+      padding: 0;
+      
+      
+    }
+    .experience h2 {
+      color: black;
+      margin-top: 50px;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      
+    }
+
+    .experience, .education {
+      margin-bottom: 30px;
+      margin-top: 30px;
+      
+    }
+    .eduction h2{
+      margin-bottom: 30px;
+    }
+
+    .experience-entry, .edu-entry {
+      display: flex;
+      margin-bottom: 15px;
+    }
+
+    .exp-left, .edu-left {
+      flex: 1;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .exp-left .date, .edu-left .year {
+      color: #777;
+      font-size: 12px;
+    }
+
+    .exp-right, .edu-right {
+      flex: 2.5;
+      padding-left: 20px;
+    }
+
+    .exp-right .company, .edu-right .degree {
+      font-weight: bold;
+      font-size: 14px;
+      text-transform: uppercase;
+    }
+
+    .description, .edu-description {
+      font-size: 13px;
+      color: #444;
+      
+    }
+    .hobbies ul{
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        font-weight: 400;
+        margin: 0;
+        padding: 0;
+    }
+    .hobbies ul li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 13px;
+  line-height: 1.2; 
+}
+
+    .exp-entry {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.exp-left {
+  flex: 1;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.exp-left .date {
+  color: #777;
+  font-size: 12px;
+}
+
+.exp-right {
+  flex: 2.5;
+  padding-left: 20px;
+}
+
+.exp-right .company {
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.exp-right .description {
+  font-size: 13px;
+  color: #444;
+}
+.hobbies{
+  margin-bottom: 0px;
+  margin-top: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="resume">
+    <div class="left">
+        <div class="image">
+            <img src="./IMG_6040-removebg-preview.png" alt="Picture">
+        </div>
+        <div class="img-text">
+            <h1>Wasi Ur Rehman</h1>
+            <h3>Network Engineer</h3>
+        </div>
+        <div class="about">
+            <h2>About Me</h2>
+            <p>Motivated and detail-oriented networking student with a strong foundation in configuring routers, switches and implementing VLANs and OSPF routing protocols. Skilled in network troubleshooting, subnetting, and simulation using Cisco Packet Tracer.</p>
+            </div>
+            
+            <div class="skills">
+                <h3>Skills</h3>
+<ul>
+    <li>Communication</li>
+    <li>Team Lead</li>
+    <li>Organization</li>
+    <li>Documentation</li>
+    <li>Design</li>
+    <li>Network Architecture</li>
+</ul>
+            </div>
+
+        
+        <div class="skills-container">
+            <div class="skills-column">
+                <h3>Software</h3>
+                <ul>
+                    <li>Packter Tracer</li>
+                    <li>MS Office</li>
+                    <li>GNS3</li>
+                    <li>Adobe Photoshop</li>
+                </ul>
+            </div>
+            <div class="skills-column">
+                <h3>Languages / FW </h3>
+                <ul>
+                    <li>JS, Node JS, Flask, Odoo</li>
+                    <li>Bootstrap, JAVA, C++</li>
+                    <li>C#, PHP, LARAVEL, Python</li>
+                    <li>MVC, Wordpress, SQL</li>
+                </ul>
+            </div>
+        </div>
+        <div class="contact">
+            <h3>Contact</h3>
+            <p> &#128205; Address: 32D Nasir Colony, Korangi Karachi</p>
+            <p> &#128222; Phone No: 0312-8716927</p>
+            <p> &#128231; Email: w.urehman2003@gmail.com</p>
+        </div>
+        <div class="reference">
+            <h3>REFERENCE</h3>
+            <p>Mubeen Ahmed <br> Instructor OnWire Technologies</p>
+            <p>Muhammad Atif <br> Head Of Dept. Ilma University</p>
+            <p>Other references Available on request</p>
+        </div>
+
+    </div>
+    <div class="right">
+        <div class="section-title">
+  <h2>Work Experience</h2>
+</div>
+
+<div class="exp-entry">
+  <div class="exp-left">
+    Jr. Network Engineer
+    <div class="date">mid 2023- late 2023</div>
+  </div>
+  <div class="exp-right">
+    <div class="company">Fiber Optics</div>
+    <div class="description">
+      Worked as a junior Network Engineer, My role was to analyze the network stats and also manage the whole over traffic on the network.
+    </div>
+  </div>
+</div>
+<div class="exp-entry">
+  <div class="exp-left">
+    Project Leader
+    <div class="date">early 2025 - mid 2025</div>
+  </div>
+  <div class="exp-right">
+    <div class="company">Ethics And Social Responsibilities</div>
+    <div class="description">
+      Leaded a ethics project with great achievement, the project goal was to achieve 50% give free education to childrens on differenct schools.
+    </div>
+  </div>
+</div>
+
+<div class="exp-entry">
+  <div class="exp-left">
+    Intern- Mern Stack
+    <div class="date">early 2023 - early 2023</div>
+  </div>
+  <div class="exp-right">
+    <div class="company"> Startrum Organization</div>
+    <div class="description">
+    Doing a project in under of seniors and aimed to achieved my coding skills in mern stack dev.
+    </div>
+  </div>
+</div>
+
+<div class="exp-entry">
+  <div class="exp-left">
+    Inter- Campus Network Design
+    <div class="date">early 20134 - mid 2024</div>
+  </div>
+  <div class="exp-right">
+    <div class="company">AJ INTERNATION</div>
+    <div class="description">
+      Designed a Inter Campus network on Packet tracer, in a mesh topology with secured network
+    </div>
+  </div>
+</div>
+
+<div class="exp-entry">
+  <div class="exp-left">
+    Secure IOT Home Design
+    <div class="date">mid 2023 - mid 2023</div>
+  </div>
+  <div class="exp-right">
+    <div class="company">UNIQUE ADVERTISING</div>
+    <div class="description">
+      Created IOT based project, with a huge success.
+    </div>
+  </div>
+</div>
+        <div class="education">
+    <div class="section-title">
+        <h2>EDUCATION</h2>
+    </div>
+
+    <div class="edu-entry">
+      <div class="edu-left">
+        ONWIRE Technologies
+        <div class="year">2025 - Present</div>
+      </div>
+      <div class="edu-right">
+        <div class="degree">Masters in Networking</div>
+        <div class="edu-description">In Progress</div>
+      </div>
+    </div>
+
+    <div class="edu-entry">
+      <div class="edu-left">
+        Iqra University
+        <div class="year">2022 - Present</div>
+      </div>
+      <div class="edu-right">
+        <div class="degree">Graduation Bachelors in Science <small>SW ENGG</small></div>
+        <div class="edu-description">
+          In Progress
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-entry">
+      <div class="edu-left">
+        Jamia Milia Govt. Degree College
+        <div class="year">2020 - 2022</div>
+      </div>
+      <div class="edu-right">
+        <div class="degree">Intermediate</div>
+        <div class="edu-description">
+          Cleared Intermediate in Pre- Engineering.
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-entry">
+      <div class="edu-left">
+        Shaheen Academy High School
+        <div class="year">2018 - 2020</div>
+      </div>
+      <div class="edu-right">
+        <div class="degree">Higher Secondary Education</div>
+        <div class="edu-description">
+          Cleared Computer Science in School.
+        </div>
+      </div>
+    </div>
+
+  </div>
+        <div class="hobbies">
+            <h2>HOBBIES</h2>
+            <ul>
+                <li>&#127921; <br> Snooker</li>
+                <li>&#128377; <br> Gaming</li>
+                <li>&#127946; <br> Swimming</li>
+                <li>&#9823; <br> Chess</li>
+                <li>&#127955; <br> Table Tennis</li>
+            </ul>
+            
+        </div>
+    </div>
+    </div>
+</body>
+</html>
